@@ -1,0 +1,24 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Raw & processed datasets (downloaded/generated locally or in Colab)
+data/
+*.zip
+
+# Large trained model binaries (keep directory structure)
+models/*.keras
+models/*.h5
+models/**/*.caffemodel
+!models/.gitkeep
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,22 @@
+{
+  "total_images_found": 853,
+  "valid_images": 848,
+  "corrupt_images": 0,
+  "missing_annotations": 0,
+  "malformed_annotations": 0,
+  "exact_duplicate_groups": 5,
+  "near_duplicate_pairs": 11,
+  "invalid_boxes_skipped": 1248,
+  "unknown_labels_skipped": 0,
+  "class_counts": {
+    "mask_weared_incorrect": 94,
+    "with_mask": 2261,
+    "without_mask": 418
+  },
+  "imbalance_ratio": 24.05,
+  "class_weights": {
+    "0": 3.0941,
+    "1": 0.6375,
+    "2": 1.5167
+  }
+}

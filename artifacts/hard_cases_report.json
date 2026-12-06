@@ -1,0 +1,11 @@
+{
+  "evaluated_model": "efficientnet_b0",
+  "synthetic_low_light_accuracy": 0.8344,
+  "synthetic_occlusion_no_mask_retention": 0.1528,
+  "natural_test_hard_case_counts": {
+    "small_face": 329,
+    "multi_person": 325,
+    "side_or_narrow": 32,
+    "low_light": 36
+  }
+}
