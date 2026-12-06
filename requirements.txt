@@ -1,5 +1,5 @@
 # Core Deep Learning & Computer Vision
-tensorflow>=2.15.0
+tensorflow>=2.20.0
 opencv-python-headless>=4.9.0
 numpy>=1.26.0
 Pillow>=10.0.0
@@ -8,6 +8,7 @@ Pillow>=10.0.0
 scikit-learn>=1.4.0
 matplotlib>=3.8.0
 pandas>=2.1.0
+reportlab>=4.0.0
 
 # Web Application
 streamlit>=1.51.0

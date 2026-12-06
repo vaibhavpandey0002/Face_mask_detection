@@ -7,12 +7,11 @@ venv/
 env/
 .pytest_cache/
 
-# Raw & processed datasets (downloaded/generated locally or in Colab)
-data/
+# Raw & processed datasets at repo root only (do NOT ignore src/data/)
+/data/
 *.zip
 
-# Large trained model binaries (keep directory structure)
-models/*.keras
+# Large legacy binaries (keep .keras models <100MB tracked for Streamlit Cloud deploy)
 models/*.h5
 models/**/*.caffemodel
 !models/.gitkeep

@@ -476,6 +476,9 @@ def render(selected_model_label: Optional[str], selected_model_path: Optional[Pa
                     ctx = webrtc_streamer(
                         key="mask-live-webrtc",
                         video_processor_factory=MaskVideoProcessor,
+                        rtc_configuration={
+                            "iceServers": [{"urls": ["stun:stun.l.google.com:19302"]}]
+                        },
                         media_stream_constraints={"video": True, "audio": False},
                         async_processing=True,
                     )
