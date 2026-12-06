@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Face Mask Detection System
 
 An end-to-end, privacy-first **two-stage deep learning application** that detects faces and classifies mask compliance into three categories: **`MASK`**, **`NO MASK`**, and **`INCORRECT MASK`** (with an **`UNCERTAIN`** fallback below the confidence threshold).
@@ -107,3 +108,7 @@ Open **http://localhost:8501** in your browser.
 - **Dataset**: [Face Mask Detection (`andrewmvd/face-mask-detection`)](https://www.kaggle.com/datasets/andrewmvd/face-mask-detection) on Kaggle.
 - **License**: **CC0: Public Domain**.
 - **Detector**: OpenCV Zoo YuNet (`face_detection_yunet_2023mar.onnx`, MIT License).
+=======
+# Face_mask_detection
+Privacy-first, two-stage Face Mask Detection system (OpenCV YuNet + EfficientNetB0/MobileNetV2) classifying Mask, No Mask, and Incorrect Mask across images, videos, and live webcam with Grad-CAM explainability.
+>>>>>>> 3a062f451cfd6fb728fc71b056a55bb4e231c65d
